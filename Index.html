@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Barani | Full Stack Developer</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header>
+  <nav>
+    <div class="logo">Barani<span>.</span></div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="menu" onclick="toggleMenu()">☰</div>
+  </nav>
+</header>
+
+<section id="home" class="hero">
+  <div class="hero-text">
+    <h3>Hello, I'm</h3>
+    <h1>Barani</h1>
+    <h2>Full Stack Developer</h2>
+    <p>I build modern, responsive and user-friendly websites using HTML, CSS, JavaScript and React.</p>
+    <a href="#projects" class="btn">View My Work</a>
+    <a href="#contact" class="btn btn-outline">Contact Me</a>
+  </div>
+  <div class="hero-img">
+    <img src="https://via.placeholder.com/300" alt="Barani">
+  </div>
+</section>
+
+<section id="about" class="section">
+  <h2 class="title">About Me</h2>
+  <p class="center-text">I am a passionate Full Stack Developer and a Virtual Intern at VINIX Technologies. I love to learn new technologies and build real-world projects. My goal is to become a skilled developer and build products that people love to use.</p>
+</section>
+
+<section id="skills" class="section">
+  <h2 class="title">My Skills</h2>
+  <div class="skills-grid">
+    <div class="skill-card">HTML</div>
+    <div class="skill-card">CSS</div>
+    <div class="skill-card">JavaScript</div>
+    <div class="skill-card">React</div>
+    <div class="skill-card">Node.js</div>
+    <div class="skill-card">MongoDB</div>
+    <div class="skill-card">Git & GitHub</div>
+    <div class="skill-card">UI Design</div>
+  </div>
+</section>
+
+<section id="projects" class="section">
+  <h2 class="title">My Projects</h2>
+  <div class="project-grid">
+    <div class="project-card">
+      <h3>Personal Portfolio Website</h3>
+      <p>Responsive portfolio website with modern UI and contact form integration.</p>
+      <p><b>Tech:</b> HTML, CSS, JavaScript</p>
+      <a href="https://github.com/yourusername" target="_blank">View on GitHub →</a>
+    </div>
+    <div class="project-card">
+      <h3>E-Commerce Website</h3>
+      <p>Online shopping website with product listing, cart and checkout UI.</p>
+      <p><b>Tech:</b> React, Node.js, MongoDB</p>
+      <a href="https://github.com/yourusername" target="_blank">View on GitHub →</a>
+    </div>
+    <div class="project-card">
+      <h3>To-Do App</h3>
+      <p>Task management app with add, delete and complete task features.</p>
+      <p><b>Tech:</b> JavaScript, LocalStorage</p>
+      <a href="https://github.com/yourusername" target="_blank">View on GitHub →</a>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="section">
+  <h2 class="title">Contact Me</h2>
+  <form id="contactForm">
+    <input type="text" id="name" placeholder="Your Name" required>
+    <input type="email" id="email" placeholder="Your Email" required>
+    <textarea id="message" placeholder="Your Message" rows="5" required></textarea>
+    <button type="submit" class="btn">Send Message</button>
+    <p id="formMsg"></p>
+  </form>
+  <div class="social">
+    <a href="mailto:yourmail@gmail.com">Email</a> |
+    <a href="https://linkedin.com/in/yourname" target="_blank">LinkedIn</a> |
+    <a href="https://github.com/yourusername" target="_blank">GitHub</a>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Barani. All Rights Reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
